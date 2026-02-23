@@ -1,0 +1,71 @@
+# --- BAĞIMLILIKLAR ---
+node_modules/
+.pnpm-store/
+
+# --- EXPO & METRO ---
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# --- HASSAS DOSYALAR (Firebase & Credentials) ---
+# Private repo olsa bile bu dosyaların git'e girmemesi en iyi pratiktir.
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+*.keystore
+/android/app/debug.keystore
+/android/app/release-key.keystore
+
+# --- NATIVE (iOS & Android) ---
+/ios
+/android
+
+# --- macOS SPECIFIC ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+*.lp
+
+# --- XCODE & iOS (Mac Geliştirme) ---
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcworkspace/
+
+# --- TYPESCRIPT & DEBUG ---
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.eslintcache
+
+# --- IDE & DİĞER ---
+app-example/
+.vscode/
+.idea/
+*.swp
+*~

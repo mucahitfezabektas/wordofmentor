@@ -1,0 +1,18 @@
+# Temel engellemeler
+node_modules/
+.expo/
+.git/
+.hg/
+dist/
+build/
+
+# Bilgisayarındaki diğer kalıntılar (HuggingFace, Rust vb.)
+.cache/
+.cargo/
+**/pytorch_model.bin
+
+# Yerel çevresel değişkenler
+.env*
+
+android/
+ios/
